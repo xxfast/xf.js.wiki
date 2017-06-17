@@ -5,9 +5,32 @@
    2. GameObject
    3. Components 
       1. Component  
-      1. Identifiable 
-      1. Debuggable   
-      1. Movable 
+      2. Identifiable 
+      3. Debuggable   
+      4. Movable  
+      5. Transformable 
+      4. Rotatable 
+   4. Managers 
+      1. Manager  
+      2. SceneManager 
 
+##### 2. Graphics
+   1. Sprite
+   2. Scene
+   2. Camera
+   3. Components 
+      1. Animatable  
+      2. Collidable 
+      3. Renderable 
  
+##### 3. Geometry 
+   1. Polygon
+   2. Circle
+   2. Rectangle
+   3. Triangle
+   4. Components 
+      1. Animatable  
+      2. Collidable 
+      3. Renderable 
+      3. Transformable
 
