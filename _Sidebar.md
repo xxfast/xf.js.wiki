@@ -4,8 +4,8 @@
    1. Game
    2. GameObject
    3. Components 
-      1. Component  
-      2. Identifiable 
+      1. [Component](https://github.com/xxfast/xf.js/wiki/Component)  
+      2. [Identifiable](https://github.com/xxfast/xf.js/wiki/Identifiable) 
       3. Debuggable   
       4. Movable  
       5. Transformable 
@@ -33,4 +33,3 @@
       2. Collidable 
       3. Renderable 
       3. Transformable
-
