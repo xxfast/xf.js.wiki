@@ -21,7 +21,7 @@
    3. Components 
       1. [Animatable](https://github.com/xxfast/xf.js/wiki/Animatable)  
       2. [CollidableSprite](https://github.com/xxfast/xf.js/wiki/CollidableSprite) 
-      3. [RenderableSprite](https://github.com/xxfast/xf.js/wiki/Renderable) 
+      3. [RenderableSprite](https://github.com/xxfast/xf.js/wiki/RenderableSprite) 
  
 ##### 3. Geometry 
    1. [Polygon](https://github.com/xxfast/xf.js/wiki/Polygon) 
@@ -29,7 +29,7 @@
    2. [Rectangle](https://github.com/xxfast/xf.js/wiki/Rectangle) 
    3. [Triangle](https://github.com/xxfast/xf.js/wiki/Triangle) 
    4. Components 
-      1. [Animatable](https://github.com/xxfast/xf.js/wiki/Animatable)   
-      2. [Collidable](https://github.com/xxfast/xf.js/wiki/Collidable)  
-      3. [Renderable](https://github.com/xxfast/xf.js/wiki/Renderable)  
-      3. [Transformable](https://github.com/xxfast/xf.js/wiki/Transformable) 
+      1. [CollidablePolygon](https://github.com/xxfast/xf.js/wiki/CollidablePolygon)  
+      2. [RenderablePolygon](https://github.com/xxfast/xf.js/wiki/RenderablePolygon)  
+      3. [TransformablePolygon](https://github.com/xxfast/xf.js/wiki/TransformablePolygon) 
+      3. [RotatablePolygon](https://github.com/xxfast/xf.js/wiki/RotatablePolygon) 
