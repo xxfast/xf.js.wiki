@@ -1,35 +1,35 @@
 #### API Reference 
 
 ##### 1. Core
-   1. Game
-   2. GameObject
+   1. [Game](https://github.com/xxfast/xf.js/wiki/Game) 
+   2. [GameObject](https://github.com/xxfast/xf.js/wiki/GameObject) 
    3. Components 
       1. [Component](https://github.com/xxfast/xf.js/wiki/Component)  
       2. [Identifiable](https://github.com/xxfast/xf.js/wiki/Identifiable) 
-      3. Debuggable   
-      4. Movable  
-      5. Transformable 
-      4. Rotatable 
+      3. [Debuggable](https://github.com/xxfast/xf.js/wiki/Debuggable)  
+      4. [Movable](https://github.com/xxfast/xf.js/wiki/Movable) 
+      5. [Transformable](https://github.com/xxfast/xf.js/wiki/Transformable)  
+      4. [Rotatable](https://github.com/xxfast/xf.js/wiki/Rotatable)  
    4. Managers 
-      1. Manager  
-      2. SceneManager 
+      1. [Manager](https://github.com/xxfast/xf.js/wiki/Manager)   
+      2. [SceneManager](https://github.com/xxfast/xf.js/wiki/SceneManager)  
 
 ##### 2. Graphics
-   1. Sprite
-   2. Scene
-   2. Camera
+   1. [Sprite](https://github.com/xxfast/xf.js/wiki/Sprite)
+   2. [Scene](https://github.com/xxfast/xf.js/wiki/Scene)
+   2. [Camera](https://github.com/xxfast/xf.js/wiki/Camera)
    3. Components 
-      1. Animatable  
-      2. Collidable 
-      3. Renderable 
+      1. [Animatable](https://github.com/xxfast/xf.js/wiki/Animatable)  
+      2. [Collidable](https://github.com/xxfast/xf.js/wiki/Collidable) 
+      3. [Renderable](https://github.com/xxfast/xf.js/wiki/Renderable) 
  
 ##### 3. Geometry 
-   1. Polygon
-   2. Circle
-   2. Rectangle
-   3. Triangle
+   1. [Polygon](https://github.com/xxfast/xf.js/wiki/Polygon) 
+   2. [Circle](https://github.com/xxfast/xf.js/wiki/Circle) 
+   2. [Rectangle](https://github.com/xxfast/xf.js/wiki/Rectangle) 
+   3. [Triangle](https://github.com/xxfast/xf.js/wiki/Triangle) 
    4. Components 
-      1. Animatable  
-      2. Collidable 
-      3. Renderable 
-      3. Transformable
+      1. [Animatable](https://github.com/xxfast/xf.js/wiki/Animatable)   
+      2. [Collidable](https://github.com/xxfast/xf.js/wiki/Collidable)  
+      3. [Renderable](https://github.com/xxfast/xf.js/wiki/Renderable)  
+      3. [Transformable](https://github.com/xxfast/xf.js/wiki/Transformable) 
