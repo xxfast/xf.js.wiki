@@ -20,7 +20,7 @@
    2. [Camera](https://github.com/xxfast/xf.js/wiki/Camera)
    3. Components 
       1. [Animatable](https://github.com/xxfast/xf.js/wiki/Animatable)  
-      2. [Collidable](https://github.com/xxfast/xf.js/wiki/Collidable) 
+      2. [CollidableSprite](https://github.com/xxfast/xf.js/wiki/CollidableSprite) 
       3. [Renderable](https://github.com/xxfast/xf.js/wiki/Renderable) 
  
 ##### 3. Geometry 
