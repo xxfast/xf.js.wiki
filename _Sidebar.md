@@ -21,7 +21,7 @@
    3. Components 
       1. [Animatable](https://github.com/xxfast/xf.js/wiki/Animatable)  
       2. [CollidableSprite](https://github.com/xxfast/xf.js/wiki/CollidableSprite) 
-      3. [Renderable](https://github.com/xxfast/xf.js/wiki/Renderable) 
+      3. [RenderableSprite](https://github.com/xxfast/xf.js/wiki/Renderable) 
  
 ##### 3. Geometry 
    1. [Polygon](https://github.com/xxfast/xf.js/wiki/Polygon) 
